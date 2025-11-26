@@ -1,0 +1,6 @@
+numpy<2
+arxiv
+sentence-transformers
+scikit-learn
+umap-learn
+tqdm
